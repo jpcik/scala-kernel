@@ -17,6 +17,16 @@ FROM ${RENKU_BASE_IMAGE}
 #    vim
 # USER ${NB_USER}
 
+
+FROM almondsh/almond:latest
+
+USER root
+RUN apt-get update && apt-get install -y graphviz
+USER $NB_UID
+RUN jupyter labextension install @jupyterlab/plotly-extension
+
+COPY --chown=1000:100 notebooks/ $HOME
+
 # Uncomment and adapt if you want to automatically install
 # python dependencies when the Docker image builds (pip or conda)
 # Note: you will need to add a (pip) requirements.txt file
