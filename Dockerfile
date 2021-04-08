@@ -40,6 +40,9 @@ RUN apt-get -y update && \
 RUN curl -Lo /usr/local/bin/coursier https://github.com/coursier/coursier/releases/download/v2.0.0-RC3-2/coursier && \
     chmod +x /usr/local/bin/coursier
 
+COPY scripts/install-kernels.sh .
+RUN chmod +x ./install-kernels.sh
+
 USER $NB_UID
 
 # ensure the JAR of the CLI is in the coursier cache, in the image
@@ -58,8 +61,8 @@ ARG ALMOND_VERSION="0.10.9"
 # i.e SCALA_VERSIONS="2.12.9 2.13.0"
 ARG SCALA_VERSIONS="2.12.9 2.13.0"
 USER $NB_UID
-COPY scripts/install-kernels.sh .
-RUN chmod +x ./install-kernels.sh
+#COPY scripts/install-kernels.sh .
+#RUN chmod +x ./install-kernels.sh
 RUN ./install-kernels.sh && \
     rm install-kernels.sh && \
     rm -rf .ivy2
