@@ -59,6 +59,7 @@ ARG ALMOND_VERSION="0.10.9"
 ARG SCALA_VERSIONS="2.12.9 2.13.0"
 USER $NB_UID
 COPY scripts/install-kernels.sh .
+RUN chmod +x ./install-kernels.sh
 RUN ./install-kernels.sh && \
     rm install-kernels.sh && \
     rm -rf .ivy2
