@@ -1,0 +1,32 @@
+{
+  "@renku_data_type": "renku.core.models.project.Project",
+  "@renku_oid": "project",
+  "agent_version": "1.1.1",
+  "annotations": [],
+  "automated_update": false,
+  "creator": {
+    "@renku_data_type": "renku.core.models.provenance.agent.Person",
+    "@renku_data_value": {
+      "affiliation": null,
+      "alternate_name": null,
+      "email": "jean-paul.calbimonte@hevs.ch",
+      "id": "mailto:jean-paul.calbimonte@hevs.ch",
+      "name": "Jean-Paul Calbimonte Pérez"
+    }
+  },
+  "date_created": {
+    "@renku_data_type": "datetime.datetime",
+    "@renku_data_value": "2021-04-08T13:13:57+00:00"
+  },
+  "description": null,
+  "id": "/projects/jean-paul.calbimonte/kernel-demo",
+  "immutable_template_files": [],
+  "keywords": [],
+  "name": "kernel-demo",
+  "template_id": "minimal",
+  "template_metadata": "{\"__template_source__\": \"https://github.com/SwissDataScienceCenter/renku-project-template\", \"__template_ref__\": \"0.1.17\", \"__template_id__\": \"minimal\", \"__namespace__\": \"jean-paul.calbimonte\", \"__automated_update__\": true, \"__repository__\": \"https://renkulab.io/gitlab\", \"__sanitized_project_name__\": \"kernel-demo\", \"__project_slug__\": \"jean-paul.calbimonte/kernel-demo\", \"name\": \"kernel-demo\"}",
+  "template_ref": "0.1.17",
+  "template_source": "https://github.com/SwissDataScienceCenter/renku-project-template",
+  "template_version": "e9e8643d244b8a5c392f3edeb6a586c4a64977a8",
+  "version": "9"
+}
