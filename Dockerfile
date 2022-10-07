@@ -56,10 +56,10 @@ ONBUILD COPY --chown=1000:100 ivy-local/ .ivy2/local/
 FROM coursier_base as local_ivy_no
 
 FROM local_ivy_no
-ARG ALMOND_VERSION="0.9.0"
+ARG ALMOND_VERSION="0.13.1"
 # Set to a single Scala version string or list of Scala versions separated by a space.
 # i.e SCALA_VERSIONS="2.12.8"
-ARG SCALA_VERSIONS="2.12.8"
+ARG SCALA_VERSIONS="2.12.8 3.1.3"
 USER $NB_UID
 #COPY scripts/install-kernels.sh .
 #RUN chmod +x ./install-kernels.sh
