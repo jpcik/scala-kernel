@@ -29,6 +29,8 @@ ARG LOCAL_IVY=no
 
 USER root
 
+RUN apt-get autoremove --purge
+
 RUN apt-get -y update && \
     apt-get install --no-install-recommends -y \
       curl \
