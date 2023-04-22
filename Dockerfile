@@ -111,5 +111,5 @@ RUN if [ -n "$RENKU_VERSION" ] ; then \
 
 RUN rm -rf ${HOME}/.renku/venv
 
-COPY --from=builder ${HOME}/.renku/venv ${HOME}/.renku/venv
+COPY --from=coursier_base ${HOME}/.renku/venv ${HOME}/.renku/venv
 
