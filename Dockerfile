@@ -29,7 +29,7 @@ ARG LOCAL_IVY=no
 
 USER root
 
-RUN apt-get autoremove --purge
+ADD "https://www.random.org/cgi-bin/randbyte?nbytes=10&format=h" skipcache
 
 RUN apt-get -y update && \
     apt-get install --no-install-recommends -y \
