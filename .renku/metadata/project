@@ -1,11 +1,10 @@
 {
-  "@renku_data_type": "renku.core.models.project.Project",
+  "@renku_data_type": "renku.domain_model.project.Project",
   "@renku_oid": "project",
-  "agent_version": "1.1.1",
+  "agent_version": "2.9.4",
   "annotations": [],
-  "automated_update": false,
   "creator": {
-    "@renku_data_type": "renku.core.models.provenance.agent.Person",
+    "@renku_data_type": "renku.domain_model.provenance.agent.Person",
     "@renku_data_value": {
       "affiliation": null,
       "alternate_name": null,
@@ -20,13 +19,21 @@
   },
   "description": null,
   "id": "/projects/jean-paul.calbimonte/kernel-demo",
-  "immutable_template_files": [],
+  "image": null,
   "keywords": [],
+  "minimum_renku_version": "2.8.0",
   "name": "kernel-demo",
-  "template_id": "minimal",
-  "template_metadata": "{\"__template_source__\": \"https://github.com/SwissDataScienceCenter/renku-project-template\", \"__template_ref__\": \"0.1.17\", \"__template_id__\": \"minimal\", \"__namespace__\": \"jean-paul.calbimonte\", \"__automated_update__\": true, \"__repository__\": \"https://renkulab.io/gitlab\", \"__sanitized_project_name__\": \"kernel-demo\", \"__project_slug__\": \"jean-paul.calbimonte/kernel-demo\", \"name\": \"kernel-demo\"}",
-  "template_ref": "0.1.17",
-  "template_source": "https://github.com/SwissDataScienceCenter/renku-project-template",
-  "template_version": "e9e8643d244b8a5c392f3edeb6a586c4a64977a8",
-  "version": "9"
+  "template_metadata": {
+    "@renku_data_type": "renku.domain_model.project.ProjectTemplateMetadata",
+    "@renku_data_value": {
+      "immutable_template_files": [],
+      "metadata": "{\"__template_source__\": \"https://github.com/SwissDataScienceCenter/renku-project-template\", \"__template_ref__\": \"0.1.17\", \"__template_id__\": \"minimal\", \"__namespace__\": \"jean-paul.calbimonte\", \"__automated_update__\": true, \"__repository__\": \"https://renkulab.io/gitlab\", \"__sanitized_project_name__\": \"kernel-demo\", \"__project_slug__\": \"jean-paul.calbimonte/kernel-demo\", \"name\": \"kernel-demo\"}",
+      "ssh_supported": false,
+      "template_id": "minimal",
+      "template_ref": "0.1.17",
+      "template_source": "https://github.com/SwissDataScienceCenter/renku-project-template",
+      "template_version": "e9e8643d244b8a5c392f3edeb6a586c4a64977a8"
+    }
+  },
+  "version": "10"
 }
